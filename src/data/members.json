@@ -1,0 +1,6 @@
+[
+  { "id": "alex", "name": "Alex", "availableSlots": ["friday", "saturday"], "maxBudget": 25 },
+  { "id": "sam", "name": "Sam", "availableSlots": ["friday", "saturday", "sunday"], "maxBudget": 30 },
+  { "id": "noor", "name": "Noor", "availableSlots": ["friday", "saturday"], "maxBudget": 25 },
+  { "id": "robin", "name": "Robin", "availableSlots": ["friday", "saturday", "sunday"], "maxBudget": 35 }
+]

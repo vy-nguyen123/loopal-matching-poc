@@ -1,0 +1,8 @@
+[
+  { "id": "walk", "name": "Park walk", "pricePerPerson": 0, "durationMinutes": 60 },
+  { "id": "picnic", "name": "Bring-your-own picnic", "pricePerPerson": 0, "durationMinutes": 90 },
+  { "id": "coffee", "name": "Coffee catch-up", "pricePerPerson": 6, "durationMinutes": 60 },
+  { "id": "bowling", "name": "Bowling", "pricePerPerson": 14, "durationMinutes": 90 },
+  { "id": "escape", "name": "Escape room", "pricePerPerson": 25, "durationMinutes": 90 },
+  { "id": "trip", "name": "Museum day trip", "pricePerPerson": 18, "durationMinutes": 240 }
+]
